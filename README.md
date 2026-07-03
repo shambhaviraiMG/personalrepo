@@ -25,6 +25,24 @@ After GitHub Pages is enabled, the site will be available at:
 - **Blog** (`blog.html`) + articles
 - Existing guides, legal pages, favicons, and app assets
 
+## Upload to GitHub (one-time)
+
+The site is ready locally. Open **Terminal** and run:
+
+```bash
+cd "/Users/shambhavirai/Desktop/Cursor Projects/personalrepo"
+./push-to-github.sh
+```
+
+Or manually:
+
+```bash
+cd "/Users/shambhavirai/Desktop/Cursor Projects/personalrepo"
+git push -u origin main --force
+```
+
+When prompted, sign in with your GitHub account (or use a [Personal Access Token](https://github.com/settings/tokens) as the password).
+
 ## Note
 
 This is **not** the production site. The `CNAME` for migynaeapp.com is intentionally excluded so this review copy does not affect the live domain.
